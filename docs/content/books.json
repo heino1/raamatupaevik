@@ -1,0 +1,203 @@
+[
+  {
+    "id": "untangling-ai",
+    "title": "Untangling AI",
+    "author": "Matt Kesby",
+    "category": "Tehisaru ja ettevõtlus",
+    "status": "pooleli",
+    "addedAt": "2026-12-15",
+    "coverStyle": "atomic",
+    "coverUrl": "media/untangling-ai/kaas.webp",
+    "coverPdfUrl": "media/untangling-ai/kaas.pdf",
+    "sample": false,
+    "description": "Ettevõtluse automatiseerimine ja tehisaruagendid. Kuidas kujundada inimeste ja tehisaru koostööd ning leida tehnoloogia abil uusi võimalusi.",
+    "overview": "Matt Kesby „Untangling AI” käsitleb ettevõtluse automatiseerimist ja tehisaruagentide kasutamist. Esimese osa materjalid keskenduvad inimeste ja tehisaru koostööle, organisatsioonide muutumisele ning inimjuhtimise ja automatiseerimise erinevatele tasemetele. See lühitutvustus põhineb lisatud kaanel ja infograafikul; sinu põhjaliku raamatuülevaate ja isiklikud märkmed saab lisada hiljem.",
+    "takeaways": [
+      "Tehisaru kasutuselevõtul on oluline katsetada ja õppida, mitte ainult muutust kõrvalt vaadata.",
+      "Inimese ja tehisaru tööjaotust saab kujundada erinevalt: iseseisvast automatiseerimisest inimese juhitud koostööni.",
+      "Esimese osa infograafik võrdleb traditsioonilist organisatsiooni paindlikuma, võrgustunud ja hübriidmeeskondadel põhineva korraldusega."
+    ],
+    "chapters": [
+      {
+        "id": "osa-1",
+        "title": "Äriedu tehisaru ajastul",
+        "summary": "Esimene osa: strateegia, agendid ja inimese-tehisaru koostöö. Infograafik koondab reaktsioonid tehisaru arengule, organisatsiooni struktuuri muutused ning HAS-mudeli viis inimese ja tehisaru tööjaotuse taset. Kuula NotebookLM-i taskuhäälingut sellest, kuidas tehisaruagendid asendavad traditsioonilise tarkvara, ja ava kõrval infograafik. Osad on päeviku materjalide jaotus, mitte raamatu kinnitatud sisukord.",
+        "podcast": {
+          "url": "media/untangling-ai/osa-1-podcast.m4a",
+          "title": "Kuidas tehisaruagendid asendavad traditsioonilise tarkvara"
+        },
+        "infographicUrl": "media/untangling-ai/osa-1-infograafik.webp"
+      }
+    ]
+  },
+  {
+    "id": "deep-work",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "category": "Eneseareng",
+    "status": "loetud",
+    "addedAt": "2026-12-08",
+    "coverStyle": "deep",
+    "sample": true,
+    "description": "Keskendumise väärtus maailmas, mis võistleb meie tähelepanu pärast. Vähem müra, rohkem tähenduslikku tööd.",
+    "overview": "Näidisülevaade: keskendumine vajab teadlikult loodud aega ja ruumi. See raamat annab päevikule võimaluse mõtiskleda tähelepanu, tööharjumuste ja katkestuste üle. Asenda see tekst oma lugemiskogemuse ja isiklike tähelepanekutega.",
+    "takeaways": [
+      "Planeeri segamatu töö jaoks eraldi aeg.",
+      "Pane tähele, millal muutub hõivatus tulemuste asendajaks.",
+      "Puhkeaeg toetab järgmist keskendumishetke."
+    ],
+    "chapters": [
+      {
+        "id": "focus",
+        "title": "Keskendumine kui oskus",
+        "summary": "Näidisteema: süvenemise harjutamine ja segajate märkamine. Kirjuta siia, mida sina proovisid."
+      },
+      {
+        "id": "rituals",
+        "title": "Töörituaalid",
+        "summary": "Näidisteema: kindel aeg, koht ja alustamisrituaal võivad aidata keskendumist hoida."
+      },
+      {
+        "id": "rest",
+        "title": "Ruumi jätmine puhkusele",
+        "summary": "Näidisteema: kuidas lõpetada tööpäev ja anda tähelepanule taastumiseks võimalus."
+      }
+    ]
+  },
+  {
+    "id": "sapiens",
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "Ajalugu",
+    "status": "loetud",
+    "addedAt": "2026-11-26",
+    "coverStyle": "sapiens",
+    "sample": true,
+    "description": "Inimkonna lugu suure plaanina. Ideed, uskumused ja ühised lood, mis on kujundanud meie maailma.",
+    "overview": "Näidisülevaade: siin võiks olla sinu mõtisklus selle üle, millised inimkonna ajalugu puudutavad ideed sind kõnetasid ja millistega sa ei nõustu. Päevik ei pea kordama tervet raamatut: see saab olla koht küsimustele ja seostele teiste loetuga.",
+    "takeaways": [
+      "Pane tähele ühiste lugude rolli koostöös.",
+      "Vaata igapäevaseid tavasid ajaloolisest kaugusest.",
+      "Erista autori tõlgendusi oma tähelepanekutest."
+    ],
+    "chapters": [
+      {
+        "id": "stories",
+        "title": "Ühised lood",
+        "summary": "Näidisteema: kuidas jagatud uskumused võimaldavad inimestel suurtes rühmades koostööd teha."
+      },
+      {
+        "id": "change",
+        "title": "Eluviiside muutumine",
+        "summary": "Näidisteema: suured muutused inimeste töös, toidus ja kogukondades."
+      },
+      {
+        "id": "questions",
+        "title": "Küsimused tulevikule",
+        "summary": "Näidisteema: millised ajaloolised seosed aitavad mõelda tänapäeva valikute üle?"
+      }
+    ]
+  },
+  {
+    "id": "thinking-fast-slow",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "category": "Psühholoogia",
+    "status": "pooleli",
+    "addedAt": "2026-11-21",
+    "coverStyle": "thinking",
+    "sample": true,
+    "description": "Kuidas me otsustame ja miks meie mõtlemine vahel eksib. Pilk intuitsiooni ja teadliku arutlemise vahele.",
+    "overview": "Näidisülevaade: see sissekanne näitab poolelioleva raamatu vaadet. Lisa tähelepanekuid lugemise käigus, mitte alles viimase lehekülje järel. Peatükkide taskuhäälingud ja slaidid aitavad keerukate ideede juurde hiljem tagasi tulla.",
+    "takeaways": [
+      "Märka, millal lähtud esmamuljest.",
+      "Küsi, milline lisateave võiks otsust muuta.",
+      "Jäta keerulise küsimuse puhul arutlemiseks aega."
+    ],
+    "chapters": [
+      {
+        "id": "intuition",
+        "title": "Intuitsioon ja arutlemine",
+        "summary": "Näidisteema: kiirete esmamuljete ja aeglasema kaalutlemise erinevused."
+      },
+      {
+        "id": "bias",
+        "title": "Mõtlemise otseteed",
+        "summary": "Näidisteema: millal on otseteed kasulikud ja millal võivad need eksitada?"
+      },
+      {
+        "id": "decisions",
+        "title": "Otsused ebakindluses",
+        "summary": "Näidisteema: milliseid küsimusi esitada enne olulist valikut?"
+      }
+    ]
+  },
+  {
+    "id": "psychology-money",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "category": "Raha ja elu",
+    "status": "loetud",
+    "addedAt": "2026-11-09",
+    "coverStyle": "money",
+    "sample": true,
+    "description": "Raha pole ainult numbrid. See on ka käitumine, isiklikud lood ja küsimus sellest, millal on piisavalt.",
+    "overview": "Näidisülevaade: siin saab mõtiskleda selle üle, kuidas isiklik kogemus ja ootused mõjutavad suhtumist rahasse. Tegemist on päeviku näidistekstiga, mitte finantsnõu ega sinu tegeliku lugemisajalooga.",
+    "takeaways": [
+      "Isiklik kogemus mõjutab rahaga seotud valikuid.",
+      "Mõtle enda jaoks läbi, mida tähendab piisavalt.",
+      "Erista oma eesmärke teiste inimeste ootustest."
+    ],
+    "chapters": [
+      {
+        "id": "experience",
+        "title": "Raha ja isiklik kogemus",
+        "summary": "Näidisteema: miks eri inimesed näevad samu rahalisi valikuid erinevalt."
+      },
+      {
+        "id": "enough",
+        "title": "Piisavalt",
+        "summary": "Näidisteema: kuidas kirjeldada omaenda eesmärke ilma pideva võrdlemiseta."
+      },
+      {
+        "id": "freedom",
+        "title": "Aeg ja vabadus",
+        "summary": "Näidisteema: millist rolli mängib raha võimaluses oma aega ise kujundada?"
+      }
+    ]
+  },
+  {
+    "id": "four-thousand-weeks",
+    "title": "Four Thousand Weeks",
+    "author": "Oliver Burkeman",
+    "category": "Filosoofia",
+    "status": "ootel",
+    "addedAt": "2026-10-28",
+    "coverStyle": "time",
+    "sample": true,
+    "description": "Ajast, piiridest ja elu päriselt elamisest. Kõike ei jõua — ja võib-olla ei peagi.",
+    "overview": "Näidisülevaade: lugemisjärjekorra sissekanne võib alata ühest küsimusest. Mida tahad sellest raamatust leida? Asenda see tekst oma ootustega ning täienda lugemise järel isiklike mõtetega.",
+    "takeaways": [
+      "Millistele tegevustele tahan teadlikult aega anda?",
+      "Mida saaksin tegemata jätta?",
+      "Kuidas olla rohkem kohal selles, mis juba toimub?"
+    ],
+    "chapters": [
+      {
+        "id": "limits",
+        "title": "Aja piirid",
+        "summary": "Näidisteema: küsimused selle kohta, kuidas oma piiratud aega mõtestada."
+      },
+      {
+        "id": "choices",
+        "title": "Teadlikud valikud",
+        "summary": "Näidisteema: millele öelda jah ja millest loobuda."
+      },
+      {
+        "id": "presence",
+        "title": "Kohalolu",
+        "summary": "Näidisteema: kuidas märgata argipäeva ilma kõike tulemuseks muutmata."
+      }
+    ]
+  }
+]

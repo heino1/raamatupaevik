@@ -1,0 +1,9 @@
+{
+  "routes": [
+    { "path": "/", "title": "Raamaturiiul" },
+    { "path": "/raamat/:id", "title": "Raamatu ülevaade" },
+    { "path": "/taskuhaalingud", "title": "Taskuhäälingud" },
+    { "path": "/slaidid", "title": "Slaidid ja infograafikud" },
+    { "path": "/paevikust", "title": "Päevikust" }
+  ]
+}
